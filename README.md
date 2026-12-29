@@ -30,13 +30,7 @@ I am a Computational Chemist with extensive experience in computational simulati
 - High-Performance Computing (HPC)
 - Advanced Computational Materials Modeling
 
-### 🤝 Collaboration
-I am interested in collaborating on computational chemistry, materials modeling, scientific computing, and AI/ML-based research projects.
 
-### 📫 Connect With Me
-- LinkedIn: [www.linkedin.com/in/sreejit-soman-19656916]
-- Email: [sreejit@nyroindia.org]
-- GitHub: [https://github.com/sree-jit]
 
 **"Bridging Computational Science, Artificial Intelligence and Materials Innovation."**
 
