@@ -20,7 +20,7 @@ I am a Computational Chemist with extensive experience in computational simulati
 ### 💻 Programming & Scientific Tools
 - **Languages:** Python, Fortran, C++
 - **Scientific Libraries:** NumPy, SciPy, Pandas, ASE, PyTorch
-- **Computational Software:** AMS/ADF, BAND, ReaxFF, Quantum ESPRESSO, ORCA, LAMMPS
+- **Computational Software:** AMS/ADF, BAND, ReaxFF, Quantum ESPRESSO, ORCA, LAMMPS, GROMACS, AMBER, SeeSAR, StarDROP, Autodock
 - **Research Areas:** Materials Design, Computational Modeling, Molecular Simulations
 
 ### 🌱 Currently Exploring
