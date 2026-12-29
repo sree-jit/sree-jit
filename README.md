@@ -1,38 +1,45 @@
 # 👋 Hello, I'm Sreejit Soman
 
-### Computational Chemist | Materials Scientist | Scientific Computing Enthusiast
+### Computational Chemist | Materials Scientist | Scientific Computing Professional
 
-Welcome to my GitHub profile!
+Welcome to my GitHub space!
 
-I am a Computational Chemist with extensive experience in computational simulations, molecular modeling, and materials science. My interests focus on applying computational chemistry, quantum mechanics, molecular dynamics, and machine learning to solve challenging scientific problems.
+I work at the intersection of computational chemistry, materials science, and scientific computing, with a strong interest in developing computational approaches to address complex scientific and engineering challenges. My technical interests span quantum chemistry, molecular simulations, electronic structure theory, and AI/ML-driven scientific research.
 
-### 🔬 Research & Technical Interests
-- Computational Chemistry and Materials Science
-- Density Functional Theory (DFT)
-- Molecular Dynamics (MD) Simulations
-- Quantum Chemistry and Electronic Structure Calculations
-- ReaxFF and Reactive Molecular Dynamics
-- Machine Learning Potentials (MACE, M3GNet)
-- Graph Neural Networks (GNN)
-- Python-based Scientific Computing
-- Multiscale Materials Modeling
+### 🔬 Research Interests & Expertise
 
-### 💻 Programming & Scientific Tools
-- **Languages:** Python, Fortran, C++
-- **Scientific Libraries:** NumPy, SciPy, Pandas, ASE, PyTorch
-- **Computational Software:** AMS/ADF, BAND, ReaxFF, Quantum ESPRESSO, ORCA, LAMMPS, GROMACS, AMBER, SeeSAR, StarDROP, Autodock
-- **Research Areas:** Materials Design, Computational Modeling, Molecular Simulations
-
-### 🌱 Currently Exploring
-- AI/ML-driven Materials Discovery
-- Machine Learning Interatomic Potentials
+- Computational Chemistry and Materials Modeling
+- Density Functional Theory (DFT) and Electronic Structure Theory
+- Molecular Dynamics and Atomistic Simulations
+- Quantum Chemical Modeling and Computational Analysis
+- Reactive Molecular Dynamics using ReaxFF
+- Machine Learning Interatomic Potentials (MACE and M3GNet)
 - Graph Neural Networks for Materials Science
-- High-Performance Computing (HPC)
-- Advanced Computational Materials Modeling
+- Computational Materials Design and Multiscale Modeling
+- AI/ML Applications in Scientific Research
+
+### 💻 Programming Languages & Computational Ecosystem
+
+- **Programming:** Python, Fortran, C++
+- **Scientific Libraries:** NumPy, SciPy, Pandas, ASE, PyTorch
+- **Simulation Platforms:** AMS/ADF, BAND, ReaxFF, Quantum ESPRESSO, ORCA, LAMMPS, GROMACS, SeeSAR, StarDROP, Turbomole, AutoDOCK
+- **Computational Methods:** DFT, MD, Reactive Force Fields, Machine Learning Potentials
+
+### 🌱 Current Areas of Exploration
+
+- AI-accelerated Materials Discovery and Design
+- Development and Application of Machine Learning Potentials
+- Graph Neural Networks for Atomistic and Materials Modeling
+- High-Performance Computing and Parallel Scientific Workflows
+- Advanced Computational Techniques for Materials Research
+- Integration of Artificial Intelligence with Computational Science
+
+### 🤝 Research & Collaboration
+
+Always open to exchanging scientific ideas, exploring innovative computational methodologies, and collaborating on research projects involving computational chemistry, materials science, molecular simulations, scientific programming, and AI/ML-driven materials discovery.
 
 
-
-**"Bridging Computational Science, Artificial Intelligence and Materials Innovation."**
+**"Advancing Scientific Discovery Through Computational Intelligence, Materials Modeling, and Innovation."**
 
 <!--
 **sree-jit/sree-jit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
